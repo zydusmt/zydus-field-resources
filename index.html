@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zydus Wellness — Field Resources</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+    }
+
+    .header {
+      background: #009da5;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header h1 {
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+    }
+
+    .header span {
+      color: #b455a0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    .subheader {
+      background: #b455a0;
+      padding: 6px 20px;
+      color: white;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .frame-wrapper {
+      position: relative;
+      width: 100%;
+      height: calc(100vh - 70px);
+      overflow: hidden;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      pointer-events: auto;
+    }
+
+    /* Overlay to block top-right corner button */
+    .blocker {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 60px;
+      height: 60px;
+      background: white;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>ZYDUS <span>WELLNESS</span></h1>
+  </div>
+  <div class="subheader">FIELD RESOURCES — MODERN TRADE</div>
+
+  <div class="frame-wrapper">
+    <iframe 
+      src="https://drive.google.com/embedfolderuid/1juQDjOVIgytjmqUMSXtnZZ1Wo2Mb5AGN?usp=sharing"
+      allowfullscreen>
+    </iframe>
+    <!-- This blocks the external open button -->
+    <div class="blocker"></div>
+  </div>
+
+</body>
+</html>
